@@ -1,11 +1,13 @@
-# Security: Attack/Offense kit
+# Security: Pentesting Kit
 
-AI plugin toolkit providing cybersecurity resources for pentesting webapp and operating system kernels across macOS, Unix and Linux environments.
+AI plugin cybersecurity toolkit for pentesting webapp and operating system kernels across macOS, Unix and Linux environments.
 
 **Content**
 
 - [Quicklinks](##References)
-- [Local Hosting Best Practices](##Local-Hosting-Best-Practices)
+- [Spiderweb Traps](##Traps)
+- [Roleplaying Agents](##Actor-Roleplay)
+
 
 ## References
 
@@ -13,31 +15,17 @@ Quicklinks to helpful blogs and sites that assisted me in learning and developin
 
 ### User Identity, Roles & Policies
 
-- [User & AI Agents Unified Security Layer](https://smallstep.com/)
-
-### Github Signing Certificates
-
-Methods for signing Git commits with verified certificates:
-
-- [GitSign Keyless](https://github.com/sigstore/gitsign)
-- [S/MIME](https://github.com/github/smimesign)
-
+- [Co-Authoring Apple Signed Certificates](): only works when actor uses time reversal on macOS. Notable signs include: machine's restoring state is backtracked, delete symlinks df
 
 ### Cryptography
 
-- To be updated.
+- [Smoke Bomb](): removes fingerprints left by actor e.g. symslinks (macOS/Unix), background task runners and daemons.
 
-### Kernel Environment: Secure Chaining 
+### Network & Subnets Packets
 
-- Scanners for NodeJS/NPM Installed Packages or Python environments.
-
-### Network & Subnets
-
-- To be updated.
-
-### Servers: Database & Filevaults
-
-- To be updated.
+- [Suprise Packets]()
+- [Happy Birthday Smokebomb]()
+- 
 
 ### Servers: API & MCP 
 
@@ -45,17 +33,14 @@ Methods for signing Git commits with verified certificates:
 
 ### Web App Security
 
-- To be updated.
+- [Knock-Knock Whoami]()
 
 ### Web Browser Domain/Mail
 
-- [Poisoning AI Webscrapers](https://github.com/austin-weeks/miasma)
+- [Mail Phishing]()
+- [Sniffers & Scanners]()
 
-## Local Hosting Best Practices
-Guides for self-hosting servers, peer-to-peer applications, VPN, TCP hackable tools dedicated to the ones who enjoy talking to the moon at the cost of their sleep.
+## Actor Roleplay
 
-- [Bot management and anti-automation](https://cheatsheetseries.owasp.org/cheatsheets/Bot_Management_and_Anti-Automation_Cheat_Sheet.html#honeypots-and-tarpits)
-
-## Local Hosting Beehives
-Guides for trapping evil actors or AI agents like honeypots, just implemented in different ways.
+Threat actor roleplay configurations and case examples.
 
